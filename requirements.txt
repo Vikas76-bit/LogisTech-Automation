@@ -1,0 +1,28 @@
+# LogisTech Warehouse Management System
+# Requirements File
+
+# Production Dependencies
+# -------------------------
+# NONE! Uses Python Standard Library Only
+
+# Python Version Required
+# python>=3.8
+
+# Standard Library Modules Used:
+# - sqlite3 (database)
+# - collections (deque for FIFO)
+# - threading (thread-safe singleton)
+# - abc (abstract base classes)
+# - bisect (sorted insertions)
+# - typing (type hints)
+# - contextlib (context managers)
+# - datetime (timestamps)
+
+# Development/Testing (Optional)
+# -------------------------
+# pytest>=7.0.0  # For advanced testing (optional)
+# black>=22.0.0  # Code formatting (optional)
+# mypy>=0.990    # Type checking (optional)
+
+# Note: This project intentionally has zero external dependencies
+# to demonstrate clean Python programming with standard library only.
